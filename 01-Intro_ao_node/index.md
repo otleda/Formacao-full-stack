@@ -3,7 +3,7 @@
 - É um ambiente que permite executar, o código JavaScript, fora do navegador. 
 - Antes dele, só conseguiamos executar código JavaScript dentro do navegador _Motores Javascript_
 - Todo navegador possui um motor JavaScript (JavaScript Enginer).
-- Esse motor converte o código JavaScript, em código de máquina ( `Código Binário` )e o executa (Compilação) - **V8 Enginer**
+- Esse motor converte o código JavaScript, em código de máquina ( `Código Binário` ) e o executa (Compilação) - **V8 Enginer**
 - O motor mais popular é o **V8**, que é usado do Google Chrome.
 - Ele tambem é usado no Node.js
 
